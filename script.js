@@ -568,7 +568,6 @@ function renderClosing() {
 
       <div class="chapter-nav no-print">
         <button onclick="navigateTo('bab6')" class="btn btn-outline">&larr; Kembali ke Bab 6</button>
-        <button onclick="window.print()" class="btn btn-navy">Cetak / Simpan PDF</button>
       </div>
     </section>
   `;
