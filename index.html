@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INFORMATIKA &amp; PERADABAN — Katalog Interaktif</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigasi Sticky -->
+  <header class="site-header no-print">
+    <div class="header-inner">
+      <button onclick="navigateTo('cover')" class="brand-btn">
+        <span class="brand-badge">IP</span>
+        <div class="brand-text">
+          <div class="brand-title">INFORMATIKA &amp; PERADABAN</div>
+          <div class="brand-sub">Katalog Inovasi Digital</div>
+        </div>
+      </button>
+
+      <nav class="top-nav" id="topNav">
+        <button data-target="cover" onclick="navigateTo('cover')" class="nav-btn active">Sampul</button>
+        <button data-target="preface" onclick="navigateTo('preface')" class="nav-btn">Pengantar</button>
+        <button data-target="bab1" onclick="navigateTo('bab1')" class="nav-btn">Bab 1</button>
+        <button data-target="bab2" onclick="navigateTo('bab2')" class="nav-btn">Bab 2</button>
+        <button data-target="bab3" onclick="navigateTo('bab3')" class="nav-btn">Bab 3</button>
+        <button data-target="bab4" onclick="navigateTo('bab4')" class="nav-btn">Bab 4</button>
+        <button data-target="bab5" onclick="navigateTo('bab5')" class="nav-btn">Bab 5</button>
+        <button data-target="bab6" onclick="navigateTo('bab6')" class="nav-btn">Bab 6</button>
+        <button data-target="closing" onclick="navigateTo('closing')" class="nav-btn">Penutup</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Konten Utama -->
+  <main class="main-container" id="mainContainer"></main>
+
+  <!-- Footer -->
+  <footer class="site-footer no-print">
+    <div class="footer-inner">
+      <p><strong>Konsep Keteknikan untuk Peradaban</strong> &bull; Universitas Yarsi Pratama (2026)</p>
+      <p>Agung Priambodo | NIM 260703027 | Teknik Informatika</p>
+    </div>
+  </footer>
+
+  <!-- Input file tersembunyi untuk mengganti gambar artefak secara langsung -->
+  <input type="file" id="imageUploader" accept="image/*" hidden />
+
+  <script src="script.js"></script>
+</body>
+</html>
